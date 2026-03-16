@@ -1,0 +1,6 @@
+n = int(input(" Число участников: \n>>> "))
+for i in range (number):
+    name = input("nВвведите имя: \n>>> ")
+    print(f" Добро пожаловать, {name}")
+print("\nГрупповой чат создан!")
+print("_" * 20)
